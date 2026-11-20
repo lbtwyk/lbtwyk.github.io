@@ -1,6 +1,6 @@
 # Yukun Wang — research portfolio
 
-Bilingual personal research homepage in a light, Apple-style design: ivory background, white cards, a single blue accent, pill buttons, serif headings and system sans-serif body text. The pixel nameplate (`assets/nameplate-*.png`, recoloured from the original pixel banner) sits above a collage of project stills (`assets/collage-*.jpg`). Sections run News and Education, Paper (AHEADance), then Internships. Published at [lbtwyk.github.io](https://lbtwyk.github.io/) using GitHub Pages from the root of `main`.
+Bilingual personal research homepage in a light, Apple-style design: ivory background, white cards, a single blue accent, pill buttons, serif headings and system sans-serif body text. The page opens with a photo cover (`assets/cover.jpg`, phones get `assets/cover-mobile.jpg`) followed by a plain serif title, the introduction and the portrait. Sections run News and Education, Paper (AHEADance), then Internships. Published at [lbtwyk.github.io](https://lbtwyk.github.io/) using GitHub Pages from the root of `main`.
 
 Static HTML, CSS, and JavaScript; no build step. Chinese is the default. The language control saves the visitor's choice; `?lang=zh` and `?lang=en` provide direct links.
 
@@ -75,3 +75,19 @@ Same palette, pixel banner and demo cards, rearranged to cut scrolling: a two-co
 ## Main-site typography (2026-11-06)
 
 Kept the pixel design as the main site. After comparing three font previews, the user selected C: Georgia for Latin text, Songti SC for Chinese on macOS, SimSun fallback, then generic serif. The selected preview’s regular body weight, font smoothing and heading weights are applied. Banner images, content, colors and layout are unchanged. The light alternative remains separate.
+
+## Photo cover replaces the pixel nameplate (2026-11-20)
+
+- The hero now opens with `assets/cover.jpg` (2292×510, shown at about 2× density on a 1120 px page): the same collage as the LinkedIn banner, rebuilt with sharper sources. Left to right: Franka grasping grapes (a frame at 15 s of the user's 1080p phone video `IMG_1664.MOV`), the Franka bowl task (`assets/collage-franka.jpg` with the "8 x" speed badge cropped out), four Unitree G1 dance styles (frames at 172 s and 205 s of the AHEADance YouTube video), and UTars (`assets/collage-utars.jpg`).
+- Phones (≤600 px) load `assets/cover-mobile.jpg` (1296×600, five tiles) so every robot stays visible instead of a centre crop.
+- The title is ordinary text below the cover (王宇堃 / Yukun Wang, plus one subtitle line). The pixel nameplates are no longer shown, and the four-tile gallery under the introduction was removed because the cover now carries those images. `og:image` points to the cover.
+- Checked at 1280, 768 and 375 px in both languages: no horizontal overflow, and the right cover file loads at each width.
+
+
+## Shorter page (2026-11-20)
+
+- Page height in Chinese: desktop 4248 → 3376 px, phone 7355 → 4902 px.
+- News is one card with six one-line items in two columns on desktop (newest research on the left: now HOI, AHEADance on arXiv / T-RL, AHEADance on the real G1; career on the right: UBTECH, Tsinghua, UCL start), one column below 900 px. The separate Education card was dropped because the introduction and the UCL item already cover it. `#education` stays as an empty anchor so old links still land near the top.
+- The AHEADance points, the UBTECH text (one question plus three bullets) and the Tsinghua text (one paragraph) are shorter. Each video keeps its title; the description under it was removed.
+- Tsinghua now sits text-left, videos-right like UBTECH. On phones every video row is a sideways swipe instead of a vertical stack.
+- Checked at 1280, 768 and 375 px in both languages: no horizontal overflow, all seven videos and the YouTube embed present, and all old section anchors (`#aheadance`, `#ubtech`, `#tsinghua`, `#planning`, `#recovery`, `#upper`, `#lower`, `#foredance`, `#demos`, `#education`) still exist.
