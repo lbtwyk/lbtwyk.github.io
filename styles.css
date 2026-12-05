@@ -161,3 +161,8 @@ h4 { font-family: var(--serif); font-size: 16px; font-weight: 600; color: var(--
 .utars { display: none; }
 .org-chip.zgca img { height: 26px; }
 #tsinghua .tsinghua-demos { grid-template-columns: 1fr 1fr; }
+
+/* RSS 2027 card (2026-12-05): second paper, two side-by-side comparison clips */
+.feature-v2 + .feature-v2 { margin-top: 20px; }
+.hoi-demos .film video { aspect-ratio: 1350 / 1000; }
+.demo-note { font-size: 13.5px; line-height: 1.65; color: var(--muted); margin-top: -8px; }
